@@ -1,0 +1,4 @@
+export default {
+  top: [],
+  bottom: []
+};

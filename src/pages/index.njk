@@ -1,0 +1,56 @@
+---
+layout: base
+permalink: /index.html
+title: 'Eric Tuovila'
+description: 'Greetings, and welcome.'
+blog:
+  title: 'Blog'
+  intro: "Nothing yet..."
+---
+
+<div class="wrapper">
+  <header class="full | section" style="--spot-color: var(--color-primary)">
+    <div class="section__inner flow region">
+      <h2 class="text-center" style="color: var(--color-light);">{{ title }}</h2>
+    </div>
+
+    {% svg "divider/waves", null, "seperator" %}
+  </header>
+
+  <article class="full | region">
+    <div class="wrapper flow prose">
+      <p>
+      Hey there, I'm Eric! Welcome to my personal site. I'm a full-time husband and dad who spends his days working in the SaaS world of Support, Implementation, and Customer Success. I'm passionate about finding creative solutions and better ways to work. In my free time I'm maintaining my home and vehicles, exploring things I can self-host with Docker, and playing with Legos or a guitar. I've also been known to dabble in karaoke.
+      </p>
+    </div>
+  </article>
+
+  <section class="full | region">
+    <!-- BOOKS CONTAINER -->
+    <div class="wrapper flow prose">
+      <h2 id="reads">Reads</h2>
+      <div class="book-grid">
+        {% for book in books %}
+          <div class="book-container">
+            <a href="{{ book.bookUrl }}" target="_blank" rel="noopener noreferrer">
+              <img src="{{ book.image }}" alt="{{ book.title }}" title="{{ book.title }}">
+            <div class="rating-overlay">
+              <div class="star-rating" data-rating="{{ book.rating }}"></div>
+            </div>
+            </a>
+          </div>
+        {% endfor %}
+      </div>
+    </div>
+  </section>
+
+  <section class="full | region">
+    <!-- MUSIC CONTAINER -->
+    <div class="wrapper flow prose">
+      <h2 id="listens">Listens</h2>
+      <a href="https://www.last.fm/user/only-devices">
+      <img eleventy:ignore src="https://lastfm-recently-played.vercel.app/api?user=only-devices" alt="Last.FM Widget" width="100%"/>
+      </a>
+    </div>
+  </section>
+</div>

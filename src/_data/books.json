@@ -1,0 +1,166 @@
+[
+  {
+    "title": "F*ck feelings",
+    "contributors": [
+      {
+        "author": {
+          "name": "Michael I. Bennett",
+          "slug": "michael-i-bennett"
+        }
+      },
+      {
+        "author": {
+          "name": "Sarah    Bennett",
+          "slug": "sarah-bennett"
+        }
+      }
+    ],
+    "rating": 3,
+    "image": "https://assets.hardcover.app/edition/20417221/a8165a167e6ccb09a4913fa4f5ecf0d718217194.jpeg",
+    "bookUrl": "https://hardcover.app/books/f-ck-feelings"
+  },
+  {
+    "title": "Ready Player One",
+    "contributors": [
+      {
+        "author": {
+          "name": "Ernest Cline",
+          "slug": "ernest-cline"
+        }
+      }
+    ],
+    "rating": 4,
+    "image": "https://assets.hardcover.app/books/26363/8270105-L.jpg",
+    "bookUrl": "https://hardcover.app/books/ready-player-one"
+  },
+  {
+    "title": "The Elias Network",
+    "contributors": [
+      {
+        "author": {
+          "name": "Simon Gervais",
+          "slug": "simon-gervais"
+        }
+      }
+    ],
+    "rating": 2,
+    "image": "https://assets.hardcover.app/external_data/61528792/cc10c0caf97e8408a07fea7dd460cc25f1b4147c.jpeg",
+    "bookUrl": "https://hardcover.app/books/the-elias-network"
+  },
+  {
+    "title": "Everything is F*cked: A Book About Hope",
+    "contributors": [
+      {
+        "author": {
+          "name": "Mark Manson",
+          "slug": "mark-manson"
+        }
+      }
+    ],
+    "rating": 4,
+    "image": "https://assets.hardcover.app/books/93954/9351865-L.jpg",
+    "bookUrl": "https://hardcover.app/books/everything-is-f-cked-a-book-about-hope"
+  },
+  {
+    "title": "Discipline Equals Freedom: Field Manual Mk1-MOD1",
+    "contributors": [
+      {
+        "author": {
+          "name": "Jocko Willink",
+          "slug": "jocko-willink"
+        }
+      }
+    ],
+    "rating": "N/A",
+    "image": "https://assets.hardcover.app/books/924697/8029541702138787.jpg",
+    "bookUrl": "https://hardcover.app/books/discipline-equals-freedom-field-manual-mk1-mod1"
+  },
+  {
+    "title": "The Obesity Code",
+    "contributors": [
+      {
+        "author": {
+          "name": "Jason Fung",
+          "slug": "jason-fung"
+        }
+      },
+      {
+        "author": {
+          "name": "Timothy Noakes",
+          "slug": "timothy-noakes"
+        }
+      }
+    ],
+    "rating": 5,
+    "image": "https://assets.hardcover.app/edition/2080768/12398696-L.jpg",
+    "bookUrl": "https://hardcover.app/books/the-obesity-code"
+  },
+  {
+    "title": "Futuristic Violence and Fancy Suits",
+    "contributors": [
+      {
+        "author": {
+          "name": "David  Wong",
+          "slug": "david-wong-48c7295c-6adf-4bda-90e9-8308fbfdce2b"
+        }
+      }
+    ],
+    "rating": 4,
+    "image": "https://assets.hardcover.app/books/31210/9242855-L.jpg",
+    "bookUrl": "https://hardcover.app/books/futuristic-violence-and-fancy-suits"
+  },
+  {
+    "title": "It Takes What It Takes",
+    "contributors": [
+      {
+        "author": {
+          "name": "Trevor Moawad",
+          "slug": "trevor-moawad"
+        }
+      },
+      {
+        "author": {
+          "name": "Andy Staples",
+          "slug": "andy-staples"
+        }
+      }
+    ],
+    "rating": 4,
+    "image": "https://assets.hardcover.app/books/445575/9279425-L.jpg",
+    "bookUrl": "https://hardcover.app/books/it-takes-what-it-takes"
+  },
+  {
+    "title": "Super Thinking",
+    "contributors": [
+      {
+        "author": {
+          "name": "Gabriel Weinberg",
+          "slug": "gabriel-weinberg"
+        }
+      },
+      {
+        "author": {
+          "name": "Lauren McCann",
+          "slug": "lauren-mccann"
+        }
+      }
+    ],
+    "rating": 4,
+    "image": "https://assets.hardcover.app/books/439671/10153705-L.jpg",
+    "bookUrl": "https://hardcover.app/books/super-thinking"
+  },
+  {
+    "title": "Shock Induction",
+    "contributors": [
+      {
+        "author": {
+          "name": "Chuck Palahniuk",
+          "slug": "chuck-palahniuk-ad0d3e17-7976-4463-8572-968a3bc07c7f"
+        }
+      }
+    ],
+    "rating": 3,
+    "image": "https://assets.hardcover.app/external_data/60383918/101c748fd05fa995974e005d09801036869fc611.jpeg",
+    "bookUrl": "https://hardcover.app/books/shock-induction"
+  }
+]
