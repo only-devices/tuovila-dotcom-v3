@@ -11,3 +11,6 @@ src/_includes/scripts
 
 # dotenv file
 .env
+
+# macOS nonsense
+.DS_Store
