@@ -1,0 +1,19 @@
+---
+title: Unquotable
+permalink: /unquotable/index.html
+description: 'Wise words, or you know, maybe not.'
+layout: page
+sizes: '(max-width: 615px) 50vw, 100vw'
+widths: [400, 520]
+---
+
+<div class="feature |  region region-space-s">
+        <custom-masonry layout="50-50">
+            {% asyncEach unquote in unquotes %}
+                {% include "partials/card-unquote.njk" %}
+            {% endeach %}
+        </custom-masonry>
+
+{% css "local" %}
+  {% include "css/custom-card.css" %}
+{% endcss %}

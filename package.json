@@ -33,6 +33,7 @@
     "@11ty/eleventy-plugin-syntaxhighlight": "^5.0.0",
     "@11ty/eleventy-plugin-webc": "^0.11.2",
     "@11ty/is-land": "^4.0.0",
+    "@supabase/supabase-js": "^2.48.1",
     "fs": "^0.0.1-security",
     "lite-youtube-embed": "^0.3.3",
     "path": "^0.12.7",

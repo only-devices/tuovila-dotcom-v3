@@ -76,7 +76,6 @@ export default async function (eleventyConfig) {
   // 	--------------------- Library and Data
   eleventyConfig.setLibrary('md', plugins.markdownLib);
   eleventyConfig.addDataExtension('yaml', contents => yaml.load(contents));
-  const books = JSON.parse(await readFile('./src/_data/books.json', 'utf-8'));
 
   // --------------------- Filters
   eleventyConfig.addFilter('toIsoString', filters.toISOString);

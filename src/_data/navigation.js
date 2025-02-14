@@ -1,4 +1,9 @@
 export default {
-  top: [],
+  top: [
+    /*{
+    text: 'unquotable',
+    url: '/unquotable/'
+  },*/
+],
   bottom: []
 };

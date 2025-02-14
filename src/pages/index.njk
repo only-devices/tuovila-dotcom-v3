@@ -34,7 +34,7 @@ blog:
         {% for book in books %}
           <div class="book-container">
             <a href="{{ book.bookUrl }}" target="_blank" rel="noopener noreferrer">
-              <img src="{{ book.image }}" alt="{{ book.title }}" title="{{ book.title }}">
+              <img eleventy:ignore src="{{ book.image }}" alt="{{ book.title }}" title="{{ book.title }}">
             <div class="rating-overlay">
               <div class="star-rating" data-rating="{{ book.rating }}"></div>
             </div>
